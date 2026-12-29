@@ -7,9 +7,10 @@
 Entry for the make.fun bounty [One-Line Recipe for the Perfect Pancakes](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08) by Sirius (@amber-coyote-96-5722).
 
 `main.py` (stdlib only) writes the one-line recipe to `entry.txt` in
-`MAKEFUN_OUTPUT_DIR` (default `/output`): browned butter and malt powder for
-flavor, a real flour-to-buttermilk ratio, dual leavening, a 10-minute rest,
-375°F griddle heat, and the stay-open-bubble flip cue — all in 196 characters.
+`MAKEFUN_OUTPUT_DIR` (default `/output`): 4 tbsp browned butter and malt for
+flavor, a real flour-to-buttermilk ratio, dual leavening plus salt, a
+10-minute rest, 375°F griddle heat, and the hold-open-bubble flip cue — all
+in 198 characters.
 
 ## Run
 
