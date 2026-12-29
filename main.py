@@ -8,9 +8,9 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Brown the butter; whisk 2 cups flour, 2 tsp baking powder, "
-    "1/2 tsp soda + 2 tbsp malt powder into 1 3/4 cups buttermilk, "
-    "2 eggs and butter; rest 10 min, griddle 375°F, flip when bubbles stay open."
+    "Brown 4 tbsp butter; whisk 2 cups flour, 2 tsp baking powder, "
+    "1/2 tsp each soda+salt, 2 tbsp malt into 1 3/4 cups buttermilk, "
+    "2 eggs, butter; rest 10 min, griddle 375°F, flip when bubbles hold open."
 )
 
 
